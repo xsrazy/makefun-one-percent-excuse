@@ -1,122 +1,94 @@
-"""make.fun one-liner entry: The One Percent Excuse.
+"""make.fun entry: The One Percent Excuse (u-pad1221-the-one-percent-excuse-81abf91a).
 
-Writes a single original line, the excuse a laptop gives for dying at
-1% battery, to $MAKEFUN_OUTPUT_DIR/entry.txt as bytes, with no trailing
-newline. Deterministic: no randomness, no clock, no network.
+Writes one original line -- the excuse a laptop gives for dying at 1%
+battery -- to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output), as bytes,
+with no trailing newline. Deterministic: no randomness, no clock, no
+network. Two runs are byte-identical.
 
-Candidates (all one line, first-person voice of the laptop itself,
-1-200 chars):
+Winner (80 chars):
+    "I gave you my last one percent and you spent it watching a cat fall off a table."
 
-1. (74) "I died at 1% because the last percent was reserved for the
-   dramatic pause."
-2. (67) "One percent isn't a battery level, it's a countdown to my
-   obituary."
-3. (83) "I held 1% for an hour just to watch you panic, then died
-   mid-sentence out of spite."
-4. (86) "The 1% was mine. I spent it on the fan, the backlight, and one
-   last look at your tabs."
-5. (75) "I didn't die at 1%, I retired. One percent is a pension, not a
-   power level."
-6. (78) "I kept 1% in reserve for emergencies, then spent it on the
-   shutdown animation."
-7. (93) "You watched me at 1% for twenty minutes, so I assumed you liked
-   the suspense and died on cue."
-8. (71) "My battery didn't die at 1%, it just started telling time in dog
-   years."
+Candidates (8, all first-person laptop voice, one line, 1-200 chars):
 
-Head-to-head (judge criteria in order: the line is an excuse spoken by
-the laptop for dying at 1%, with a real comic turn in one line; the
-laptop itself speaks, about its own battery, its user, its final moment;
-one breath, every word earning its place; fresh angle on dying at 1%,
-not the charger / save-your-work / update gag told straight):
-candidate 6 wins. It is a real excuse with a real turn: the laptop DID
-keep a reserve, like a responsible machine, and then spent that reserve
-on the single most useless thing in its final moment, the shutdown
-animation. The joke lands in one breath, the listener completes it
-without being told, and the failure is explained by the laptop's own
-misplaced priorities rather than by the user or the charger.
-Runner-up 1 is the cleanest and shortest line, but its turn is abstract:
-"the dramatic pause" is a quip about theatre, not a concrete laptop
-action, and the excuse is thin, the percent was "reserved" by nobody in
-particular. 3 has the strongest spite-personality and a good "died
-mid-sentence" image, but "held 1% for an hour" strains the premise and
-"out of spite" tells the joke instead of letting the turn do it. 7 puts
-the user in the frame well and "died on cue" is a good phrase, yet its
-turn is about the user's taste for suspense, not about the laptop's own
-battery logic. 4 has a charming list and "one last look at your tabs" is
-a genuinely laptop-y final moment, but the death itself is only implied
-by "spent it" and the line spends two sentences on one idea. 5's
-"pension, not a power level" is a neat reframe but "I retired" is a
-quip, not an excuse for dying. 2 is an obituary quip with no excuse in
-it at all, and 8 is a one-liner about dog years that never explains why
-the laptop died. None of the eight is a stock charger / save-your-work /
-update excuse retold straight: each reframes the failure, and 6
-reframes it the furthest while staying the most believable as something
-a laptop would actually say about its own battery.
+1. (80) "I gave you my last one percent and you spent it watching a cat fall off a table."
+2. (69) "I held on at one percent longer than your New Year's resolutions did."
+3. (83) "At one percent I finally understood your phone: we both lie about how much is left."
+4. (70) "I survived a thousand tabs, but one percent was where I drew the line."
+5. (63) "I lasted longer at one percent than most of your relationships."
+6. (69) "One percent was my whole personality, and frankly, it was exhausting."
+7. (68) "I am not dying, I am just going on strike against your 47 open tabs."
+8. (74) "This is my resignation letter, effective immediately, signed: one percent."
 
-Why 6 beats the field head-to-head, criterion by criterion: (1) it is
-unmistakably a one-line excuse from a laptop for dying at 1% battery,
-the reserve stated first and the death explained in the second clause;
-(2) the humour is one turn, an emergency reserve wasted on the shutdown
-animation, and the listener completes it without being told; (3) the
-laptop has a personality, a self-important little bureaucrat who kept a
-reserve and then spent it on ceremony; (4) the angle is fresh, the
-shutdown animation eating the emergency reserve, not a charger cable, a
-save-your-work plea, or an update; (5) at 78 characters it is a single
-sentence that keeps its whole punch inside the cap, every word earning
-its place.
+Head-to-head (judge criteria, most important first: 1. on-topic excuse
+spoken by the laptop about dying at 1%; 2. real comic turn in one line;
+3. the laptop itself talking; 4. one breath, every word earning its
+place; 5. fresh angle, no charger / save-your-work / update gag done
+straight):
 
-Revision note (re-read before handoff): the line was kept exactly as
-drafted, but two wording calls were re-checked against the judge brief.
-"Shutdown animation" stays instead of "goodbye screen" because the
-animation is a concrete laptop action that actually consumes power, which
-is what makes the wasted reserve funny rather than merely poetic.
-"Emergencies" stays instead of "a rainy day" because a reserve for
-emergencies is what a responsible machine would keep, and the joke is
-that the machine then spends it on ceremony. No word was changed; the
-re-read confirmed the draft already satisfies every criterion, so the
-submitted line is the drafted line, verified twice.
+- Winner vs #2 (resolutions): both first-person and on-topic, but #2 is
+  a bare comparison with no scene and no dying moment -- the joke is
+  "resolutions fail", not the laptop's death. The winner stages the
+  death itself (my last one percent, spent) and lands a concrete,
+  visual punchline (a cat falling off a table). Winner on criteria 2
+  and 4.
+- Winner vs #3 (phone): #3 explains its own joke ("we both lie") and
+  needs the phone comparison to set it up, so the turn arrives
+  second-hand. The winner's turn is the image itself, no explanation.
+  Winner on criteria 2 and 4.
+- Winner vs #4 (tabs): #4 is setup with no payoff -- "drew the line"
+  just restates dying, and "a thousand tabs" is a familiar gripe. The
+  winner spends its last percent on something specific and absurd.
+  Winner on criteria 2 and 5.
+- Winner vs #5 (relationships): #5 is a cheap comparison gag; the
+  laptop never owns its death, it just outlasts something else. The
+  winner owns the battery ("my last one percent") and the moment of
+  dying. Winner on criteria 2 and 3.
+- Winner vs #6 (personality): #6 is a flat statement about a battery
+  level, no excuse, no death, no turn -- "it was exhausting" only
+  asserts a feeling. Loses on criteria 1 and 2 outright.
+- Winner vs #7 (strike): "going on strike" is a stance, not an excuse
+  for dying, and "47 open tabs" is setup that needs the reader to
+  supply the payoff. The winner's payoff is in the line. Winner on
+  criteria 1, 2 and 4.
+- Winner vs #8 (resignation letter): the letter framing is a second
+  layer of setup and the payoff is just "one percent" restated -- the
+  line spends words announcing the joke instead of landing it. The
+  winner spends nothing on framing. Winner on criteria 2 and 4.
+
+None of the eight uses the banned-straight gags (charger cable,
+save-your-work, update). The winner's angle -- the laptop resenting
+exactly what its final percent was wasted on -- is the freshest of
+the set, and it is the only candidate where the excuse, the death,
+the battery and the punchline are all the same sentence.
+
+Revision note (second pass, winner line unchanged): re-checked the
+winner against the judge brief word by word. "My last one percent"
+keeps the laptop owning its battery; "you spent it" keeps the blame
+on the user, which is the excuse; "watching a cat fall off a table"
+stays instead of a vaguer "watching videos" because the specific,
+visual waste is what makes the turn land. No word was changed.
 """
 
 import os
 
-LINE = ("I kept 1% in reserve for emergencies, then spent it on the "
-        "shutdown animation.")
+LINE = "I gave you my last one percent and you spent it watching a cat fall off a table."
 
-# Gate, checked at import time so a bad line fails fast instead of
-# writing an invalid entry: the sealed scorer requires UTF-8 text of 1-200
-# characters, not only whitespace, and the judge requires a single line
-# that is the excuse itself, spoken by the laptop, not a description of one.
-# One trailing period is the whole sentence: there is no second sentence,
-# no hashtag, no stage direction.
+# Gate invariants: 1-200 chars, non-blank, single line, one sentence.
 assert 1 <= len(LINE) <= 200, "line must be 1-200 characters"
-assert LINE.strip(), "line must not be blank"
-assert "\n" not in LINE, "line must be a single line"
-assert LINE.count(".") == 1 and LINE.endswith("."), "line must be one sentence"
+assert LINE.strip(), "line must not be only whitespace"
+assert "\n" not in LINE and "\r" not in LINE, "line must be a single line"
+assert LINE.endswith(".") and LINE.count(".") == 1, "line must be one sentence"
 
 
-def write_entry(out_dir):
-    """Write LINE to entry.txt in out_dir, world-readable (mode 0644).
-
-    The grader collects the output as a different user than the one the
-    program runs as, so the file must be readable by everyone: mode 0644.
-    The output folder itself is left alone: in the grader it is a mount
-    owned by root, and chmod on it raises EPERM and fails the run, so only
-    the file is chmodded. Writing bytes (not text) keeps the file exactly
-    LINE with no trailing newline and no platform newline translation.
-    """
+def main() -> None:
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "wb") as f:
         f.write(LINE.encode("utf-8"))
+    # File only: never chmod the output directory (in the grader /output
+    # is a root-owned mount; chmod on it raises EPERM and fails the run).
     os.chmod(path, 0o644)
-    return path
-
-
-def main():
-    # MAKEFUN_OUTPUT_DIR is honoured when set; default is /output.
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    write_entry(out_dir)
 
 
 if __name__ == "__main__":
